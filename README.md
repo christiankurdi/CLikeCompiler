@@ -6,7 +6,6 @@ This project was developed as part of a Compiler Design course with certain fram
 
 
 ## Features
-
 - Lexical analysis and tokenization
 - Recursive-descent parsing
 - Abstract Syntax Tree (AST) construction
@@ -20,40 +19,9 @@ This project was developed as part of a Compiler Design course with certain fram
 - Java bytecode generation
 - Execution of compiled programs on the JVM
 
+
 ## Compilation Pipeline
-Source Code
-
-    ↓
-    
-Lexer
-
-    ↓
-    
-Parser
-
-    ↓
-    
-AST
-
-    ↓
-    
-Semantic Analyzer
-
-    ↓
-    
-Intermediate Representation
-
-    ↓
-    
-Jasmin Assembly
-
-    ↓
-    
-Java Bytecode
-
-    ↓
-    
-Execution
+Source Code --> Lexer --> Parser --> AST --> Semantic Analyzer --> Intermediate Representation --> Jasmin Assembly --> Java Bytecode --> Execution
 
 
 ## Project Structure
