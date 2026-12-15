@@ -1,7 +1,7 @@
 
 # C-Like Compiler
 
-CLIC is a compiler written in Java that translates a minimalist C-like programming language into Java Virtual Machine (JVM) bytecode. The compiler performs lexical analysis, parsing, semantic analysis, intermediate code generation, and JVM/Jasmin code generation, producing executable Java bytecode from source programs.
+This is a compiler written in Java that translates a minimalist C-like programming language into Java Virtual Machine (JVM) bytecode. The compiler performs lexical analysis, parsing, semantic analysis, intermediate code generation, and JVM/Jasmin code generation, producing executable Java bytecode from source programs.
 This project was developed as part of a Compiler Design course with certain framework or support files provided where applicable. The compiler functionality implementation, including lexical analysis, parsing, semantic analysis, intermediate representation (IR) generation, and JVM/Jasmin code generation, was implemented by Christian Kurdi unless otherwise noted.
 
 
@@ -82,5 +82,7 @@ ant clean
 
 ## Author
 Christian Kurdi
+
 Bachelor of Science in Computer Science
+
 Eastern New Mexico University
