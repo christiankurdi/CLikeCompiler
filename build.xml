@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+
+<project name="MiniLangCompiler" default="compile">
+
+    <property name="src.dir" value="src"/>
+    <property name="build.dir" value="bin"/>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete file="Main.j"/>
+        <delete file="Main.class"/>
+    </target>
+
+
+    <target name="compileCompiler">
+
+        <mkdir dir="${build.dir}"/>
+
+        <javac
+            srcdir="${src.dir}"
+            destdir="${build.dir}"
+            includeantruntime="false"
+            source="11"
+            target="11"/>
+    </target>
+
+    <target name="compile" depends="compileCompiler">
+
+        <!--Run compiler-->
+        <java
+            classname="compiler.Main"
+            fork="true"
+            failonerror="true">
+
+            <classpath>
+                <pathelement location="${build.dir}"/>
+            </classpath>
+
+	    <arg value="${args}"/>
+
+        </java>
+
+
+        <!--Assemble with Jasmin-->
+        <exec executable="java">
+            <arg value="-jar"/>
+            <arg value="lib/jasmin.jar"/>
+            <arg value="Main.j"/>
+        </exec>
+
+    </target>
+
+
+    <target name="run" depends="compile">
+
+        
+
+        <!--Run the class with JVM-->
+        <java 
+            classname="Main" 
+            fork="true">
+        </java>
+
+    </target>
+
+</project>
